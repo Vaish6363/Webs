@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhan Travels | Premier Taxi Service in Mangalore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 font-sans text-slate-900 relative">
+
+    <div class="bg-slate-900 text-slate-300 text-sm py-2 px-4 hidden md:flex justify-between items-center z-50 relative">
+        <div class="flex space-x-6">
+            <a href="mailto:suhantravelshmi@gmail.com" class="hover:text-white transition">
+                <i class="fas fa-envelope text-yellow-400 mr-2"></i> suhantravelshmi@gmail.com
+            </a>
+        </div>
+        <div class="flex items-center">
+            <i class="fas fa-phone-alt text-yellow-400 mr-2"></i> 
+            <a href="tel:+917259260123" class="hover:text-white transition">+91 7259260123</a>
+            <span class="mx-2 text-slate-500">|</span>
+            <a href="tel:+919900712690" class="hover:text-white transition">+91 9900712690</a>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow-md sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img src="logo.png" alt="Suhan Travels Logo" class="h-12 md:h-16 w-auto object-contain">
+                    </a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 font-medium">
+                        <a href="#" class="text-blue-800 border-b-2 border-blue-800 px-1 py-2">Home</a>
+                        <a href="#services" class="hover:text-blue-800 transition px-1 py-2">Services</a>
+                        <a href="#gallery" class="hover:text-blue-800 transition px-1 py-2">Offers</a>
+                        <button onclick="toggleModal()" class="bg-blue-800 text-white px-6 py-2 rounded-full hover:bg-blue-900 transition shadow-md font-bold">Book a Cab</button>
+                    </div>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMobileMenu()" class="text-blue-800 hover:text-blue-900 focus:outline-none">
+                        <i id="mobileMenuIcon" class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 absolute w-full left-0 shadow-xl transition-all duration-300">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="#" onclick="toggleMobileMenu()" class="block px-3 py-3 text-blue-800 font-bold border-b border-slate-100">Home</a>
+                <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-3 text-slate-700 hover:text-blue-800 font-medium border-b border-slate-100">Services</a>
+                <a href="#gallery" onclick="toggleMobileMenu()" class="block px-3 py-3 text-slate-700 hover:text-blue-800 font-medium border-b border-slate-100">Offers & Fleet</a>
+                <div class="flex justify-between px-3 py-3 border-b border-slate-100">
+                    <a href="tel:+917259260123" class="text-slate-600 flex items-center gap-2"><i class="fas fa-phone-alt text-yellow-500"></i> Call Us</a>
+                    <a href="https://wa.me/917259260123" class="text-slate-600 flex items-center gap-2"><i class="fab fa-whatsapp text-green-500"></i> WhatsApp</a>
+                </div>
+                <button onclick="toggleModal(); toggleMobileMenu()" class="w-full mt-4 bg-blue-800 text-white px-6 py-3 rounded-lg hover:bg-blue-900 transition shadow-md font-bold text-center">Book a Cab Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-slate-900 min-h-[500px] md:h-[600px] flex items-center text-white bg-[url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80')] bg-cover bg-center py-12 md:py-0">
+        
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-black/90 via-black/60 to-transparent"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left z-10 w-full">
+            <div class="pointer-events-auto inline-block backdrop-blur-sm bg-black/30 p-6 md:p-10 rounded-3xl border border-white/10 shadow-2xl w-full md:w-auto">
+                
+                <div class="inline-block bg-yellow-400 text-blue-900 px-4 py-1 rounded-full font-bold mb-4 md:mb-6 text-xs md:text-sm tracking-wide uppercase shadow-lg border border-yellow-300">
+                    <i class="fas fa-tag mr-1"></i> Fares starting at just ₹299
+                </div>
+                
+                <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-3 md:mb-4 leading-tight text-white drop-shadow-2xl">
+                    Explore Coastal Karnataka <br><span class="text-yellow-400">With Shree Matha</span>
+                </h1>
+                
+                <h2 class="text-lg md:text-3xl font-light mb-4 md:mb-6 italic text-slate-200 drop-shadow-lg">
+                    "Your Journey, Our Priority"
+                </h2>
+                
+                <p class="text-base md:text-xl mb-6 md:mb-10 max-w-2xl text-slate-100 drop-shadow-md mx-auto md:mx-0">
+                    Reliable 24/7 taxi services, self-driving rentals, and intercity travel across Mangalore and Udupi.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center md:justify-start">
+                    <a href="#services" class="backdrop-blur-md bg-white/10 border border-white/30 text-white px-6 py-3 md:px-8 md:py-4 rounded-lg font-bold hover:bg-white/20 transition shadow-lg text-center w-full sm:w-auto">
+                        View Services
+                    </a>
+                    <button onclick="toggleModal()" class="bg-yellow-400 text-blue-900 px-6 py-3 md:px-8 md:py-4 rounded-lg font-bold hover:bg-yellow-500 transition text-center shadow-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        <i class="fas fa-taxi"></i> Book Online Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-yellow-400 py-10 border-b-4 border-blue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-blue-900 text-yellow-400 rounded-full flex items-center justify-center text-xl md:text-2xl mb-3 shadow-lg"><i class="fas fa-clock"></i></div>
+                    <h4 class="font-bold text-blue-900 text-base md:text-lg">Accurate Timing</h4>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-blue-900 text-yellow-400 rounded-full flex items-center justify-center text-xl md:text-2xl mb-3 shadow-lg"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h4 class="font-bold text-blue-900 text-base md:text-lg">Value for Money</h4>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-blue-900 text-yellow-400 rounded-full flex items-center justify-center text-xl md:text-2xl mb-3 shadow-lg"><i class="fas fa-shield-alt"></i></div>
+                    <h4 class="font-bold text-blue-900 text-base md:text-lg">Safety Assured</h4>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-blue-900 text-yellow-400 rounded-full flex items-center justify-center text-xl md:text-2xl mb-3 shadow-lg"><i class="fas fa-map-marker-alt"></i></div>
+                    <h4 class="font-bold text-blue-900 text-base md:text-lg">24/7 Pickup/Drop</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-12 md:py-16 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 md:mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-800">Our Fleet & Latest Offers</h2>
+                <div class="w-16 md:w-20 h-1 bg-blue-800 mx-auto mt-3 md:mt-4 rounded"></div>
+            </div>
+
+            <div class="relative h-[300px] md:h-[600px] bg-slate-900 rounded-xl md:rounded-2xl overflow-hidden shadow-2xl group border-2 md:border-4 border-white">
+                
+                <div id="gallery-slider" class="flex w-[400%] h-full transition-transform duration-700 ease-in-out">
+                    <img src="1.jpeg" class="w-1/4 h-full object-contain cursor-pointer hover:opacity-95 transition" onclick="openLightbox(this.src)" alt="Suhan Travels Fleet 1">
+                    <img src="2.jpeg" class="w-1/4 h-full object-contain cursor-pointer hover:opacity-95 transition" onclick="openLightbox(this.src)" alt="Suhan Travels Fleet 2">
+                    <img src="3.jpeg" class="w-1/4 h-full object-contain cursor-pointer hover:opacity-95 transition" onclick="openLightbox(this.src)" alt="Suhan Travels Service Info">
+                    <img src="4.jpeg" class="w-1/4 h-full object-contain cursor-pointer hover:opacity-95 transition" onclick="openLightbox(this.src)" alt="Suhan Travels Packages">
+                </div>
+
+                <button onclick="prevSlide()" class="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-20 bg-black/60 hover:bg-yellow-400 hover:text-blue-900 border border-white/20 text-white w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full backdrop-blur-md transition-all duration-300 opacity-100 md:opacity-0 group-hover:opacity-100 shadow-lg">
+                    <i class="fas fa-chevron-left md:text-xl"></i>
+                </button>
+                
+                <button onclick="nextSlide()" class="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-20 bg-black/60 hover:bg-yellow-400 hover:text-blue-900 border border-white/20 text-white w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full backdrop-blur-md transition-all duration-300 opacity-100 md:opacity-0 group-hover:opacity-100 shadow-lg">
+                    <i class="fas fa-chevron-right md:text-xl"></i>
+                </button>
+                
+                <div class="absolute bottom-3 md:bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-20 pointer-events-none">
+                    <div id="dot-0" class="w-2 h-2 md:w-3 md:h-3 rounded-full bg-yellow-400 transition-colors"></div>
+                    <div id="dot-1" class="w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-colors"></div>
+                    <div id="dot-2" class="w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-colors"></div>
+                    <div id="dot-3" class="w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-colors"></div>
+                </div>
+            </div>
+            <p class="text-center text-xs text-slate-500 mt-3 md:hidden"><i class="fas fa-hand-pointer"></i> Tap image to zoom</p>
+        </div>
+    </section>
+
+    <div id="imageLightbox" class="fixed inset-0 z-[60] hidden bg-black/95 backdrop-blur-sm flex justify-center items-center p-2 md:p-4 transition-opacity duration-300">
+        <button onclick="closeLightbox()" class="absolute top-4 right-4 md:top-6 md:right-6 text-white hover:text-yellow-400 text-3xl md:text-4xl focus:outline-none z-50 transition bg-black/50 w-12 h-12 rounded-full flex items-center justify-center">
+            <i class="fas fa-times"></i>
+        </button>
+        <img id="lightboxImg" src="" class="max-w-full max-h-[85vh] md:max-h-[90vh] object-contain rounded-lg shadow-2xl" alt="Expanded View">
+    </div>
+
+    <section id="services" class="py-16 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 md:mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-800">Our Premium Services</h2>
+            <p class="text-slate-500 mt-2 md:mt-3 text-base md:text-lg">The best Taxi Service With The Best Pricing</p>
+            <div class="w-16 md:w-20 h-1 bg-yellow-400 mx-auto mt-4 rounded"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:border-yellow-400 transition group">
+                <div class="text-blue-800 text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition origin-left"><i class="fas fa-taxi"></i></div>
+                <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4">24 Hours Taxi Service</h3>
+                <p class="text-sm md:text-base text-slate-600">Round-the-clock local and intercity travel with our well-maintained fleet of Swift Dzire & Etios.</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:border-yellow-400 transition group">
+                <div class="text-blue-800 text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition origin-left"><i class="fas fa-key"></i></div>
+                <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4">Self Driving Rentals</h3>
+                <p class="text-sm md:text-base text-slate-600">Prefer driving yourself? Rent our top-condition cars for a private, flexible travel experience.</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:border-yellow-400 transition group">
+                <div class="text-blue-800 text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition origin-left"><i class="fas fa-plane-arrival"></i></div>
+                <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4">Airport Pickup</h3>
+                <p class="text-sm md:text-base text-slate-600">Punctual and hassle-free pickup and drop services from Mangalore International Airport.</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:border-yellow-400 transition group">
+                <div class="text-blue-800 text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition origin-left"><i class="fas fa-om"></i></div>
+                <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4">Package Tours</h3>
+                <p class="text-sm md:text-base text-slate-600">Specialized tours for Coastal Karnataka temples (Saptha Kshetra) in spacious Innova Crystas.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white pt-16 md:pt-20 pb-10 border-t-8 border-yellow-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 md:gap-12 mb-12 md:mb-16">
+            <div>
+                <h3 class="text-xl md:text-2xl font-bold mb-1 md:mb-2">SHREE MATHA</h3>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-yellow-400 tracking-tight mb-4 md:mb-6">SUHAN TRAVELS</h2>
+                <p class="text-slate-400 mb-2 font-medium">Proprietor: SUNIL SHETTY</p>
+                <p class="text-sm md:text-base text-slate-400 mb-6">Providing safe, reliable, and affordable travel solutions across Coastal Karnataka.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-blue-900 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-blue-900 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/917259260123" target="_blank" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-green-500 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4 md:mb-6 underline decoration-yellow-400 underline-offset-8">Our Fleet & Services</h4>
+                <ul class="space-y-3 md:space-y-4 text-sm md:text-base text-slate-400">
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-yellow-400 text-sm"></i> Toyota Innova Crysta</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-yellow-400 text-sm"></i> Swift Dzire & Toyota Etios</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-yellow-400 text-sm"></i> 24 Hours Taxi Service</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-yellow-400 text-sm"></i> Self Driving Car Rentals</li>
+                </ul>
+            </div>
+            <div class="sm:col-span-2 md:col-span-1">
+                <h4 class="text-lg font-bold mb-4 md:mb-6 underline decoration-yellow-400 underline-offset-8">Contact Information</h4>
+                <ul class="space-y-3 md:space-y-4 text-sm md:text-base text-slate-300">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-map-marker-alt text-yellow-400 mt-1 w-4 text-center"></i> 
+                        <span>Bhagavathi nagar, Kodialbail,<br>Mangalore.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-phone-alt text-yellow-400 mt-1 w-4 text-center"></i> 
+                        <div class="flex flex-col space-y-1">
+                            <a href="tel:+917259260123" class="hover:text-yellow-400 transition">+91 72592 60123 (Primary)</a>
+                            <a href="tel:+919900712690" class="hover:text-yellow-400 transition">+91 99007 12690</a>
+                            <a href="tel:+919986161220" class="hover:text-yellow-400 transition">+91 99861 61220</a>
+                            <a href="tel:+917975464902" class="hover:text-yellow-400 transition">+91 79754 64902</a>
+                        </div>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-envelope text-yellow-400 w-4 text-center"></i> 
+                        <a href="mailto:suhantravelshmi@gmail.com" class="hover:text-yellow-400 transition break-all">suhantravelshmi@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 pt-6 md:pt-8 text-center text-slate-500 text-sm px-4">
+            <p>&copy; 2026 Suhan Travels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="bookingModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex justify-center items-center p-4 transition-opacity duration-300">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto transform scale-100 transition-transform">
+            <div class="sticky top-0 bg-blue-900 px-5 md:px-6 py-4 flex justify-between items-center text-white border-b-4 border-yellow-400 z-10">
+                <h3 class="text-lg md:text-xl font-bold flex items-center gap-2"><i class="fas fa-taxi text-yellow-400"></i> Book Your Ride</h3>
+                <button onclick="toggleModal()" class="text-white hover:text-yellow-400 focus:outline-none transition">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <form id="bookingForm" onsubmit="sendToWhatsApp(event)" class="p-5 md:p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Full Name *</label>
+                        <input type="text" id="b_name" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Phone Number *</label>
+                        <input type="tel" id="b_phone" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="+91 XXXXX XXXXX">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Pickup Location *</label>
+                        <div class="relative">
+                            <i class="fas fa-map-marker-alt absolute left-3 top-3 text-green-500"></i>
+                            <input type="text" id="b_from" required class="w-full border border-slate-300 rounded-lg pl-9 pr-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="Mangalore Airport">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Drop Location *</label>
+                        <div class="relative">
+                            <i class="fas fa-map-marker-alt absolute left-3 top-3 text-red-500"></i>
+                            <input type="text" id="b_to" required class="w-full border border-slate-300 rounded-lg pl-9 pr-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="E.g., Udupi">
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Date *</label>
+                        <input type="date" id="b_date" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Service Type *</label>
+                        <select id="b_service" class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition text-sm">
+                            <option value="Chauffeur Driven Taxi">Chauffeur Driven Taxi</option>
+                            <option value="Self Drive Rental">Self Drive Rental</option>
+                            <option value="Package Tour">Package Tour</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-slate-700 mb-1">Vehicle Preference</label>
+                    <select id="b_vehicle" class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 outline-none transition text-sm">
+                        <option value="Any Vehicle">Any Vehicle</option>
+                        <option value="Swift Dzire / Etios">Swift Dzire / Toyota Etios</option>
+                        <option value="Toyota Innova Crysta">Toyota Innova Crysta</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-bold py-3 px-4 rounded-lg flex justify-center items-center gap-2 transition shadow-lg text-sm md:text-base">
+                    <i class="fab fa-whatsapp text-xl md:text-2xl"></i> Send Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // --- Mobile Menu Logic ---
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('mobileMenuIcon');
+            
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                menu.classList.add('hidden');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+
+        // --- Modal Logic ---
+        function toggleModal() {
+            const modal = document.getElementById('bookingModal');
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+            }
+        }
+
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            // Check if clicking the backdrop, not the form container itself
+            if (e.target === this) toggleModal();
+        });
+
+        // --- WhatsApp Logic ---
+        function sendToWhatsApp(event) {
+            event.preventDefault(); 
+            const name = document.getElementById('b_name').value;
+            const phone = document.getElementById('b_phone').value;
+            const from = document.getElementById('b_from').value;
+            const to = document.getElementById('b_to').value;
+            const date = document.getElementById('b_date').value;
+            const service = document.getElementById('b_service').value;
+            const vehicle = document.getElementById('b_vehicle').value;
+
+            const message = `*New Inquiry from Website*%0A%0A`
+                          + `*Name:* ${name}%0A`
+                          + `*Contact:* ${phone}%0A`
+                          + `*Service:* ${service}%0A`
+                          + `*Pickup:* ${from}%0A`
+                          + `*Drop:* ${to}%0A`
+                          + `*Date:* ${date}%0A`
+                          + `*Vehicle:* ${vehicle}%0A%0A`
+                          + `Hi Sunil, please confirm availability and pricing.`;
+
+            const waURL = `https://wa.me/917259260123?text=${message}`;
+            window.open(waURL, '_blank');
+            toggleModal();
+            document.getElementById('bookingForm').reset();
+        }
+
+        // --- Lightbox Logic ---
+        function openLightbox(imageSrc) {
+            const lightbox = document.getElementById('imageLightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            
+            lightboxImg.src = imageSrc;
+            lightbox.classList.remove('hidden');
+            clearInterval(slideInterval); 
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('imageLightbox');
+            lightbox.classList.add('hidden');
+            startInterval();
+        }
+
+        document.getElementById('imageLightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+
+        // --- Gallery Slider Logic ---
+        let currentSlide = 0;
+        const totalSlides = 4;
+        const sliderTrack = document.getElementById('gallery-slider');
+        let slideInterval;
+
+        function updateDots() {
+            for(let i=0; i<totalSlides; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if(i === currentSlide) {
+                    dot.classList.remove('bg-white/50');
+                    dot.classList.add('bg-yellow-400');
+                } else {
+                    dot.classList.remove('bg-yellow-400');
+                    dot.classList.add('bg-white/50');
+                }
+            }
+        }
+
+        function updateSliderPosition() {
+            const offset = currentSlide * 25;
+            sliderTrack.style.transform = `translateX(-${offset}%)`;
+            updateDots();
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSliderPosition();
+            resetInterval();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSliderPosition();
+            resetInterval();
+        }
+
+        function startInterval() {
+            slideInterval = setInterval(nextSlide, 4000); // 4 seconds between auto slides
+        }
+
+        function resetInterval() {
+            clearInterval(slideInterval);
+            startInterval();
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            startInterval();
+        });
+    </script>
+
+</body>
+</html>
